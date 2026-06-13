@@ -1,0 +1,13 @@
+{
+  "project": "squillive",
+  "version": "0.1.0",
+  "progress": [
+    {"step": "scaffold_created", "status": "done"},
+    {"step": "metadata_index", "status": "pending"},
+    {"step": "vetting_scripts", "status": "done"},
+    {"step": "packager_template", "status": "done"},
+    {"step": "site_theme", "status": "pending"}
+  ],
+  "last_updated_by": "assistant",
+  "note": "Branch squillive-init created. Further automation can resume using this manifest."
+}
